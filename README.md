@@ -125,20 +125,14 @@ codesys-fluidsim-pneumatic-stamping-clamping/
 ├── README.md
 ├── LICENSE
 ├── codesys_project/
-│   ├── TesFix2.project
+│   ├── ElectroPneumatic.project
 │   └── Ladder_Diagram.pdf
 ├── fluidsim_project/
 │   ├── Stamping_Clamping_Station.ct
-│   └── Rangkaian_Elektro_Pneumatik.pdf
+│   └── Stamping_Clamping_Station.pdf
 └── docs/
-    ├── cover_banner.jpg
-    ├── electropneumatic_schematic.png
-    ├── ladder_rung1_3.png
-    ├── ladder_rung4_5.png
-    ├── hmi_idle.png
-    ├── timing_diagram.png
     ├── simulation_live.png
-    └── Portofolio_Stamping_Clamping_Otomatis_CODESYS_FluidSIM.pdf
+    └── timing_diagram.png
 ```
 
 ---
